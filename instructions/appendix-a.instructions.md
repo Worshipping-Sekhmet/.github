@@ -1,5 +1,5 @@
 ---
-applyTo: "**/appendices/**"
+applyTo: "**manuscript/08_appendix_a_governance_patterns/**"
 ---
 
 # Instructions — Appendix A (Governance Patterns)
